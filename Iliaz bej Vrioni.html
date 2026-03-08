@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="./style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iliaz bej Vrioni</title>
+</head>
+<body>
+       <header class="main-header">
+
+  <div class="logo">
+    <a href="index.html">Discover Albania</a>
+  </div>
+ <div class="menu-toggle">&#9776;</div>
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="cities.html">Cities</a>
+    <a href="explore.html">Explore</a>
+    <a href="#">Food</a>
+    <a href="#">Nature</a>
+    <a href="#">Contact</a>
+  </nav>
+
+</header>
+  <div class="history-block">
+
+  <img src="./Iliaz_Vrioni.jpg"
+       class="history-img" style="height: 400px;">
+
+  <div class="history-text">
+    <h3>Iliaz bej Vrioni</h3>
+    <p>Iljaz or Ilias Bey Vrioni (Berat, January 1882 – Paris, March 17, 1932) was a landowner, civil servant, signatory of the Albanian Declaration of Independence, prime minister, several-time minister, and diplomat of the Albanian state.
+
+For his significant contribution to international relations, he was decorated by the French Republic in the 1920s with the high order Grand Officier de la Légion d'Honneur.</p>
+<h2>Biography</h2><hr>
+<p>Iljaz (Ilias) Bey Vrioni was born in Berat into the noble Vrioni family, the beloved son of the Albanian National Awakening figure Mehmet Ali Pasha Vrioni and his second wife Hysnije Hanëm Vokopola. In 1890, his father died, leaving Iljaz an orphan. He was then raised among the children of his uncle Aziz Pasha. At home he received lessons in the Albanian language from the Shkodra teacher Kolë Kraja.
+
+He attended the ruzdiye school in his hometown, continued his secondary education in the idadi of Ioannina, and later pursued higher education at the “Mylkie” School of Administration in the capital of the Ottoman Empire, graduating in 1905.
+
+After the Young Turk Revolution (Hyrrijet), he served as Mayor of Berat from 1908 to 1911. In 1912, he was a delegate to the Assembly of Vlora, where he also became a member of the Council of Elders. In 1914, he was part of the Albanian delegation that offered the crown to Prince Wied.
+
+Between 1914 and 1918, he stayed in Corfu, where his wife Xhemile Hanëm Dino gave birth to their son Yusuf.
+
+In 1920, he was a delegate of Berat at the Congress of Lushnja, after which he became Prime Minister and Minister of Foreign Affairs in the second government formed after the congress. Vrioni was considered a compromise figure between political factions. His governments, which lasted only a few months, focused mainly on foreign policy, particularly the international recognition of Albania’s independence and the promotion of good neighborly relations. Domestically, he worked on organizing administrative institutions with foreign experts, planning state revenues, prioritizing education, and drafting a law for parliamentary elections.
+
+He was elected deputy of the Dibra prefecture (1921–1922), but was replaced in 1922.
+
+After the intervention of Serbian forces in 1921, his second government was formed in July as a coalition between the People’s Party and the Progressive Party, of which he was a member at the time. However, political conflicts led to an interpellation in October of the same year, which resulted in the fall of his government.
+
+From 1923 to 1925, he was re-elected deputy of the Berat prefecture, representing the independent group. He later became Minister of Foreign Affairs in the Vërlaci government and briefly served again as Prime Minister for ten days shortly before the June Revolution of 1924.
+
+He left Albania afterward, and the Noli government declared him wanted for political reasons.
+
+He returned after the Triumph of Legality, serving again as Minister of Foreign Affairs during the transitional period from December 1924 to January 1925. On 12 February 1927, he was again appointed Minister of Foreign Affairs, serving until 18 April 1929, during which time he also temporarily held the post of Minister of Justice. From 1929 to 1932, he served as plenipotentiary minister to the United Kingdom and France, for the second time after the period 1925–1926.
+
+He died of a heart attack in Paris and was buried in Berat. A mausoleum (tyrbe) was built for him by usta Sinan Hasan Dibra near the Lead Mosque (Xhamia e Plumbit) in the city.
+
+In 1946, the communist regime exhumed the remains of the former prime minister and threw them into the Osum River in Berat. His remains have never been found, leaving this important personality of the Albanian nation without a grave.</p>
+
+  </div>
+</div>
+<script src="script.js"></script>
+<script>
+
+const toggle = document.querySelector(".menu-toggle");
+const menu = document.querySelector(".menu");
+
+toggle.onclick = (e) => {
+  e.stopPropagation();
+  menu.classList.toggle("active");
+};
+
+document.addEventListener("click", function(event) {
+  if (!menu.contains(event.target) && !toggle.contains(event.target)) {
+    menu.classList.remove("active");
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DHimiter Tutulani</title>
+</head>
+<body>
+    <header class="main-header">
+
+  <div class="logo">
+    <a href="index.html">Discover Albania</a>
+  </div>
+ <div class="menu-toggle">&#9776;</div>
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="cities.html">Cities</a>
+    <a href="explore.html">Explore</a>
+    <a href="#">Food</a>
+    <a href="#">Nature</a>
+    <a href="#">Contact</a>
+  </nav>
+
+</header>
+ <div class="history-block">
+
+  <img src="./Dhimitër_Tutulani.jpg"
+       class="history-img" style="height: 500px;">
+
+  <div class="history-text">
+    <h3>Dhimitër Tutulani</h3>
+
+<p>
+<strong>Dhimitër Tutulani</strong>, also known by the names <strong>Dhimitraq</strong> or 
+<strong>Taq</strong> (born March 19, 1875, in Berat – died 1937), was an 
+<strong>Albanian lawyer</strong> and one of the <strong>signatories of the Albanian Declaration of 
+    Independence</strong>.
+    <hr>
+    <h2>Biography</h2>
+
+<p>
+<strong>Dhimitër Tutulani</strong> was born on March 19, 1875, in the Gorica neighborhood of Berat. 
+His family originally came from Vithkuq and had settled in Berat about two centuries earlier after 
+leaving Voskopojë. They became successful merchants and landowners, owning farmland and olive 
+groves around the city.
+</p>
+
+<p>
+He completed his early education in Berat and later attended the 
+<strong>Zosimea Gymnasium in Ioannina</strong>, where he learned several European languages. 
+Afterwards, he studied <strong>Law at the University of Athens</strong>. After graduating, he 
+returned to Berat and opened his own law office. He married Marie Nova and had three children.
+</p>
+
+<p>
+Tutulani became involved in the patriotic and intellectual circles of Berat, working with figures 
+such as Jorgji Karbunara and Nyzhet Vrioni. He actively participated in the Albanian national 
+movement during the early 20th century and supported efforts for Albanian independence.
+</p>
+
+<p>
+In <strong>1912</strong>, he was chosen as a delegate from Berat to the 
+<strong>Assembly of Vlorë</strong>, where he signed the <strong>Albanian Declaration of 
+    Independence</strong>. Later, he also participated as a delegate in the 
+    <strong>Congress of Durrës (1918)</strong> and the <strong>Congress of Lushnjë (1920)</strong>.
+</p>
+
+<p>
+Besides his political activity, he contributed to social and cultural life. He supported the 
+</p>
+<p>
+Dhimitër Tutulani died in Berat in 1937. In his will, he donated part of his wealth to the city to 
+support schools, roads, and public welfare.
+</p>
+  </div>
+ </div>
+
+<script src="script.js"></script>
+<script>
+
+const toggle= document.querySelector(".menu-toggle");
+const menu = document.querySelector(".menu");
+
+toggle.onclick = (e) => {
+  e.stopPropagation();
+  menu.classList.toggle("active");
+};
+
+document.addEventListener("click", function(event) {
+  if (!menu.contains(event.target) && !toggle.contains(event.target)) {
+    menu.classList.remove("active");
+  }
+});
+
+</script>
+</body>
+</html>

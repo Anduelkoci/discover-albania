@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omer Vrioni</title>
+</head>
+<body>
+   <header class="main-header">
+
+  <div class="logo">
+    <a href="index.html">Discover Albania</a>
+  </div>
+ <div class="menu-toggle">&#9776;</div>
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="cities.html">Cities</a>
+    <a href="explore.html">Explore</a>
+    <a href="#">Food</a>
+    <a href="#">Nature</a>
+    <a href="#">Contact</a>
+  </nav>
+
+</header>
+
+    <div class="history-block">
+
+  <img src="./Omer_Vrionis.jpg"
+       class="history-img" style="height: 400px;">
+
+  <div class="history-text">
+    <h3>Omer Pasha Vrioni</h3>
+    <p>Omer Pasha Vrioni (Greek: Ομέρ Βρυώνης, Omer Vryonis; 1789–1836) was an Albanian leader in the early 19th century within the Ottoman Empire. He served Mehmet Ali of Egypt and Ali Pasha of Ioannina, and later fought against the Greek War of Independence and in the Russo-Turkish War (1828–1829).</p>
+    <hr>
+    <h2>Biography</h2>
+    <p>Omer Pasha Vrioni was born in Vrijon near Berat, a village today known as Ullinjas. He was the youngest son of Xhelal Fejzo, who, according to Eqrem Bey Vlora, was at that time the head of the tailors’ guild in the city of Berat.
+
+At a young age he fled to Egypt out of fear of a blood feud with Ibrahim Pasha of Vlora, a conflict inherited by his family from an earlier dispute involving Ahmet Pasha Ngurza, the father-in-law of the pasha. According to the French consul François Pouqueville, Ismail Pasha had confiscated his property and exiled him.
+
+During his exile in Egypt, Vrioni distinguished himself in the Battle of Abu-Menef against the British. Later, after marrying a widowed Mamluk princess, he left Egypt and his service to Mehmet Ali Pasha. He returned with considerable wealth and entered the service of Ali Pasha of Ioannina.
+
+Omer Vrioni later led the campaign to incorporate the Sanjak of Berat into the Pashalik of Ioannina, which at the time was governed by Ibrahim Pasha. Ibrahim Pasha was captured and taken to Ioannina as a prisoner. With the removal of the Vlora family, the Vrioni family became the most important household in the sanjak.
+
+When Ali Pasha was declared a rebel (fermanli) against the Ottoman Sultan, Vrioni supported him and served as his treasurer. At first he was ordered to defend the eastern entrance of Ioannina, but later he reached an agreement with Ismail Pasha, the commander of the Sultan’s forces. Vrioni withdrew his army in exchange for being granted the Pashalik of Berat.
+
+After the death of Ali Pasha, Vrioni was among the commanders sent by Hurshid Ahmed Pasha to suppress the Greek War of Independence, which had begun in March 1821. On April 24, 1821, he defeated the Greek forces in the Battle of Alamana, where their commander Athanasios Diakos was captured and executed.
+
+However, Vrioni’s advance was temporarily stopped by Odysseas Androutsos, who with a small group of men inflicted heavy losses on his forces during the Battle of Gravia on May 8, 1821.</p>
+  </div>
+    </div>
+    <script src="script.js"></script>
+    <script>
+
+const toggle = document.querySelector(".menu-toggle");
+const menu = document.querySelector(".menu");
+
+toggle.onclick = (e) => {
+  e.stopPropagation();
+  menu.classList.toggle("active");
+};
+
+document.addEventListener("click", function(event) {
+  if (!menu.contains(event.target) && !toggle.contains(event.target)) {
+    menu.classList.remove("active");
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jusuf Vrioni</title>
+</head>
+<body>
+    <header class="main-header">
+
+  <div class="logo">
+    <a href="index.html">Discover Albania</a>
+  </div>
+ <div class="menu-toggle">&#9776;</div>
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="cities.html">Cities</a>
+    <a href="explore.html">Explore</a>
+    <a href="#">Food</a>
+    <a href="#">Nature</a>
+    <a href="#">Contact</a>
+  </nav>
+
+</header>
+    <div class="history-block">
+
+  <img src="./Isuf_Vrioni_2016_stamp_of_Albania.jpg"
+       class="history-img" style="height: 400px;">
+
+  <div class="history-text">
+    <h3>Jusuf Vrioni</h3>
+    <p>Jusuf (or Isuf) Vrioni (Corfu, 16 March 1916 – Paris, 1 June 2001) was an Albanian translator and diplomat.</p>
+    <hr>
+    <h2>Biography</h2>
+    <p>Jusuf (Isuf) Vrioni was born in Corfu on March 16, 1916, the son of Iljaz Bey Vrioni and Xhemile Hanëm Dino. He spent part of his childhood in Corfu and Berat, and later moved to Paris in 1925, when his father was appointed Minister of Foreign Affairs and Albanian diplomat.
+
+He completed his education in Paris, studying at Janson de Sailly High School, the École des Hautes Études Commerciales (HEC), and the Institut d'Études Politiques.
+
+In 1947, he was arrested by the communist regime in Albania and sentenced to 15 years in prison and forced labor. After his release, he worked as a translator.
+
+Vrioni became widely known for translating the works of the Albanian writer Ismail Kadare into French, helping introduce Albanian literature to the international audience.
+
+In 1998, he was appointed Ambassador of Albania to UNESCO and was awarded the Chevalier de la Légion d'Honneur by the French Republic.
+
+He died in Paris on June 1, 2001, while serving as Albania’s ambassador to UNESCO.</p>
+<hr>
+<h2>Honours</h2>
+<p>Berat, the birthplace of the Vrioni family, honored Jusuf Vrioni after his death. On June 18, 2001, the municipality of the city awarded him the title Honorary Citizen.
+
+In recognition and appreciation of translators who have made significant contributions to the promotion of Albanian literature in foreign languages and cultures, the Ministry of Culture, Tourism, Youth and Sports of the Republic of Albania established the Jusuf Vrioni Award in 2006.</p>
+  </div>
+    </div>
+    <script src="script.js"></script>
+    <script>
+
+const toggle = document.querySelector(".menu-toggle");
+const menu = document.querySelector(".menu");
+
+toggle.onclick = (e) => {
+  e.stopPropagation();
+  menu.classList.toggle("active");
+};
+
+document.addEventListener("click", function(event) {
+  if (!menu.contains(event.target) && !toggle.contains(event.target)) {
+    menu.classList.remove("active");
+  }
+});
+</script>
+
+</body>
+</html>

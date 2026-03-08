@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seit Vrioni</title>
+</head>
+<body>
+     <header class="main-header">
+
+  <div class="logo">
+    <a href="index.html">Discover Albania</a>
+  </div>
+ <div class="menu-toggle">&#9776;</div>
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="cities.html">Cities</a>
+    <a href="explore.html">Explore</a>
+    <a href="#">Food</a>
+    <a href="#">Nature</a>
+    <a href="#">Contact</a>
+  </nav>
+
+</header>
+    <div class="history-block">
+  <div class="history-text">
+    <h3>The Vrioni Family</h3>
+    <p><strong>The Vrioni family</strong> (Turkish: Viryon Zâdeler) was one of the major Albanian 
+        feudal families during the Ottoman Empire and remained influential until the beginning of 
+        the communist regime. From their early ancestor   
+        <a href="./Omer Vrioni.html" style="color: red;"> Omer Vrioni</a> to the well-known 
+        translator <a href="./Jusuf Vrioni.html" style="color: red;">Jusuf Vrioni</a>, members of 
+        the family made significant contributions to Albanian history both before and after 
+        independence.</p>
+    <hr>
+    <h2>Historical Background</h2>
+    <p>The Vrioni family was one of the most important Albanian aristocratic families during the 
+        Ottoman period and remained influential until the rise of the communist regime in Albania. 
+        They belonged to the group of powerful noble families known as konaqe or 
+        <a href="./oxhaqe.html" style="color: red;">Oxhaqe</a>, which included other notable 
+        families such as the Vlora, Toptani, Bushati, Dino, and Vërlaci families.Members of these 
+        families often held titles such as Pasha or Bey, which corresponded to important positions 
+        within the Ottoman administration, granted by official decrees of the Ottoman Sultan.
+        According to several historical sources, the Vrioni family is believed to have descended 
+        from the Byzantine Palaiologos dynasty. The family appeared in the Vilayet of Ioannina in 
+        the 17th century, particularly in the Berat region, where they served as sipahis within the 
+        Ottoman military and administrative system. One of the most notable members was Omer Pasha 
+        Vrioni, an important Ottoman general in the early 19th century, known for his role in 
+        battles in Egypt against Napoleon and in the siege of Missolonghi.The Vrioni family also 
+        played a major role in Albanian national history. Mehmet Ali Pasha Vrioni was a member of 
+        the Central Committee for the Defense of Albanian Rights and later Vice President of the 
+        League of Prizren (1878). Later, Ilias Bey Vrioni and Sami Bey Vrioni became signatories 
+        of the Albanian Declaration of Independence on 28 November 1912. The family also 
+        contributed significantly to education and culture. They supported the Albanian language 
+        movement, helped finance the first Albanian school in Berat, and contributed to the 
+        establishment of the Normal School of Elbasan. Another important contribution was the 
+        foundation of the city of Fier in 1864, initiated by Omer Pasha Vrioni.After World War II, 
+        the communist regime in Albania persecuted the Vrioni family, confiscated their properties, 
+        destroyed part of their cultural heritage, and imprisoned or executed many family members. 
+        Despite this, the historical and cultural legacy of the Vrioni family remains an important 
+        part of Albanian history.</p>
+<hr>
+    <script src="script.js"></script>
+    <script>
+
+const toggle = document.querySelector(".menu-toggle");
+const menu = document.querySelector(".menu");
+
+toggle.onclick = (e) => {
+  e.stopPropagation();
+  menu.classList.toggle("active");
+};
+
+document.addEventListener("click", function(event) {
+  if (!menu.contains(event.target) && !toggle.contains(event.target)) {
+    menu.classList.remove("active");
+  }
+});
+</script>
+</body>
+</html>

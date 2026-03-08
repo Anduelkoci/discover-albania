@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milika Jaho</title>
+</head>
+<body>
+    <header class="main-header">
+
+  <div class="logo">
+    <a href="index.html">Discover Albania</a>
+  </div>
+ <div class="menu-toggle">&#9776;</div>
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="cities.html">Cities</a>
+    <a href="explore.html">Explore</a>
+    <a href="#">Food</a>
+    <a href="#">Nature</a>
+    <a href="#">Contact</a>
+  </nav>
+
+</header>
+ <div class="history-block">
+
+  <img src="./Milika_Jaho.jpg"
+       class="history-img" style="height: 500px;">
+
+  <div class="history-text">
+    <h3>Milika Jaho</h3>
+
+<p>
+<strong>Milika Jaho</strong> (born October 16, 1942, in Berat) is an Albanian educator and 
+politician who served as <strong>Mayor of Berat from 1996 to 2000</strong> and as a 
+<strong>member of the Parliament of Albania</strong>.
+</p>
+
+<p>
+After completing high school, she received the opportunity to study architecture in Germany, 
+where she completed a preparatory language year. In 1965, she graduated from the 
+<strong>University of Tirana</strong> with a degree in 
+<strong>Albanian language and literature</strong>, later specializing in pedagogy and psychology.
+</p>
+
+<p>
+After university, she worked as a teacher at the pedagogical school in Berat. Due to political 
+issues affecting her family, she later taught Albanian language in the village of 
+<strong>Lapardha</strong> and later in <strong>Dushnik</strong>. For many years she also taught 
+pedagogy and psychology courses for teachers continuing their education.
+</p>
+
+<p>
+Until 1991 she worked as a teacher before becoming the 
+<strong>director of the “Mangalem” school</strong> in Berat. Later she worked in the local 
+education administration and participated in the <strong>democratic movement in Albania</strong>.
+</p>
+
+<p>
+In 1996 she was elected <strong>Mayor of Berat</strong> and also served as a 
+<strong>Member of Parliament</strong>. She holds the honorary title 
+<strong>“Teacher of the People”</strong> for her contributions to education.
+</p>
+  </div>
+ </div>
+    <script src="script.js"></script>
+         <script>
+
+const toggle= document.querySelector(".menu-toggle");
+const menu = document.querySelector(".menu");
+
+toggle.onclick = (e) => {
+  e.stopPropagation();
+  menu.classList.toggle("active");
+};
+
+document.addEventListener("click", function(event) {
+  if (!menu.contains(event.target) && !toggle.contains(event.target)) {
+    menu.classList.remove("active");
+  }
+});
+
+</script>
+</body>
+</html>
