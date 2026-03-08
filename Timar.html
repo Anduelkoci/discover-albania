@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timar</title>
+</head>
+<body>
+    <header class="main-header">
+
+  <div class="logo">
+    <a href="index.html">Discover Albania</a>
+  </div>
+ <div class="menu-toggle">&#9776;</div>
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="cities.html">Cities</a>
+    <a href="explore.html">Explore</a>
+    <a href="#">Food</a>
+    <a href="#">Nature</a>
+    <a href="#">Contact</a>
+  </nav>
+
+</header>
+<div class="history-block">
+  <div class="history-text">
+    <h3>Timar</h3>
+
+<p>
+A <strong>timar</strong> was a type of land grant given by the <strong>Ottoman Sultan</strong> 
+between the 14th and 16th centuries. It usually had an annual tax revenue of less than 
+<strong>20,000 akçe</strong>. The income generated from the land served as compensation for 
+military service.
+</p>
+
+<p>
+A holder of a timar was known as a <strong>timariot</strong>. If the annual revenue of the land 
+ranged from <strong>20,000 to 100,000 akçe</strong>, the land was called a <strong>zeamet</strong>. 
+If the income exceeded <strong>100,000 akçe</strong>, it was known as a <strong>has</strong>.
+</p>
+
+<p>
+Because of the limited historical documentation from the early Ottoman period, it is difficult to 
+determine the exact origin of the timar system. However, elements of this system can be traced back
+to earlier traditions in pre-Islamic empires such as those of the <strong>Middle East, Rome, 
+Byzantium, and pre-Islamic Iran</strong>.
+</p>
+<hr>
+<h2>The Timar System</h2>
+
+<p>
+In the <strong>Ottoman Empire</strong>, the <strong>timar system</strong> was a land administration 
+system in which revenues from conquered territories were granted as temporary land holdings to 
+<strong>sipahis</strong> (cavalry soldiers) and other members of the military class, including 
+<strong>Janissaries</strong> and servants of the Sultan.
+</p>
+
+<p>
+These land grants were given as compensation for military service instead of regular salaries. 
+In rare cases, women could also become holders of timars, especially those connected to the 
+imperial family or high-ranking Ottoman elites.
+</p>
+
+<p>
+Timars were usually small estates with an annual income of less than <strong>20,000 akçe</strong> 
+(an Ottoman silver coin). Larger estates were known as <strong>zeamets</strong> or 
+<strong>has</strong>, depending on the level of revenue they produced.
+</p>
+
+<p>
+The timar system existed roughly from the <strong>14th to the 16th century</strong>. Its main goals 
+were financial, administrative, and expansionist. It helped the Ottoman state support its army 
+without paying regular wages, increase the number of soldiers and cavalry, and strengthen direct 
+control over newly conquered territories.
+</p>
+
+<p>
+Through this system, the Ottoman state also aimed to centralize the authority of the Sultan and 
+reduce the power of local feudal elites. The timar system gradually declined and eventually ended 
+during the <strong>18th century</strong>.
+</p>
+<hr>
+<h2>Power and Responsibilities</h2>
+
+<p>
+Within the <strong>timar system</strong>, the Ottoman state granted the holder of a timar, 
+usually a <strong>sipahi (cavalryman)</strong>, authority over fertile lands, uncultivated areas, 
+forests, fruit trees, and water resources within the timar territory.
+</p>
+
+<p>
+Sipahis often appointed representatives such as <strong>kethüda, vekil, or voyvoda</strong> 
+to collect taxes and manage the territory on their behalf. They were allowed to collect certain 
+tax revenues from agricultural lands in exchange for their military service to the state.
+</p>
+
+<p>
+They were responsible for supervising the land and ensuring that peasants cultivated it properly. 
+Sipahis were rewarded when they brought abandoned land back into cultivation, but they could be 
+punished if their actions caused peasants to abandon the land.
+</p>
+  </div>
+</div>
+    <script src="script.js"></script>
+    <script>
+
+const toggle = document.querySelector(".menu-toggle");
+const menu = document.querySelector(".menu");
+
+toggle.onclick = (e) => {
+  e.stopPropagation();
+  menu.classList.toggle("active");
+};
+
+document.addEventListener("click", function(event) {
+  if (!menu.contains(event.target) && !toggle.contains(event.target)) {
+    menu.classList.remove("active");
+  }
+});
+</script>
+</body>
+</html>

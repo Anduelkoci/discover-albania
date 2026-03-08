@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenel Prodani</title>
+</head>
+<body>
+    <header class="main-header">
+
+    <div class="logo">
+        <a href="index.html">Discover Albania</a>
+    </div>
+    <div class="menu-toggle">&#9776;</div>
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="cities.html">Cities</a>
+    <a href="explore.html">Explore</a>
+    <a href="#">Food</a>
+    <a href="#">Nature</a>
+    <a href="#">Contact</a>
+    <a href="admin.html" id="adminLink" style="display:none;">Admin</a>
+  </nav>
+
+    </div>
+
+    </header>
+    <div class="history-block">
+  <div class="history-text">
+    <h3>Zenel Prodani</h3>
+
+<p>
+<strong>Zenel Prodani</strong> (Kolonjë, June 15, 1886 – Tirana, 1969) was an Albanian national 
+activist, public administrator, and government official who served several times as mayor and 
+prefect.
+</p>
+<hr>
+<h2>Life</h2>
+
+<p>
+He completed his higher studies in <strong>Istanbul</strong> in public administration. On 
+November 1, 1920, he served as <strong>Deputy Prefect of Vlora</strong>.
+</p>
+
+<p>
+On June 18, 1930, he was appointed <strong>Mayor of Shkodër</strong>, serving until 
+January 15, 1931. He was reappointed to the same position on May 1, 1933, and served until 
+August 27, 1937. During this period, the land of the Fushë Çelë Mosque was expropriated and the 
+cemetery was relocated to the Komane cemetery.
+</p>
+
+<p>
+Later he was appointed <strong>Prefect of Berat</strong>, and after July 17, 1939, he served as 
+<strong>Prefect of Tirana</strong> until December 22, 1941.
+</p>
+
+<p>
+In 1945 he was arrested and sentenced to three years in prison with forced labor by the Special 
+Court. In 1948, for political reasons, he was forced to leave Tirana and move to Elbasan. He was 
+released from prison in 1951 and died in Tirana in 1969.
+</p>
+  </div>
+    </div>
+
+    <script src="script.js"></script>
+     <script>
+
+const toggle= document.querySelector(".menu-toggle");
+const menu = document.querySelector(".menu");
+
+toggle.onclick = (e) => {
+  e.stopPropagation();
+  menu.classList.toggle("active");
+};
+
+document.addEventListener("click", function(event) {
+  if (!menu.contains(event.target) && !toggle.contains(event.target)) {
+    menu.classList.remove("active");
+  }
+});
+
+</script>
+</body>
+</html>

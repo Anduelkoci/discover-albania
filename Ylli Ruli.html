@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ylli Ruli</title>
+</head>
+<body>
+    <header class="main-header">
+
+    <div class="logo">
+        <a href="index.html">Discover Albania</a>
+    </div>
+    <div class="menu-toggle">&#9776;</div>
+  <nav class="menu">
+    <a href="index.html">Home</a>
+    <a href="cities.html">Cities</a>
+    <a href="explore.html">Explore</a>
+    <a href="#">Food</a>
+    <a href="#">Nature</a>
+    <a href="#">Contact</a>
+    <a href="admin.html" id="adminLink" style="display:none;">Admin</a>
+  </nav>
+
+    </div>
+
+    </header>
+    <div class="history-block">
+  <div class="history-text">
+    <h3>Ylli Ruli</h3>
+
+<p>
+<strong>Ylli Ruli</strong> was an Albanian university professor, writer, and the <strong>Mayor of Berat</strong> from <strong>1992 to 1996</strong>.
+</p>
+
+<p>
+In addition to his political roles, Ruli had a distinguished academic career. He is known for his important contributions as a <strong>writer and researcher</strong>, particularly as the co-author of an influential book that helped establish standards in the field of the <strong>Albanian language</strong>.
+</p>
+  </div>
+    </div>
+    <script src="script.js"></script>
+    <script>
+
+const toggle= document.querySelector(".menu-toggle");
+const menu = document.querySelector(".menu");
+
+toggle.onclick = (e) => {
+  e.stopPropagation();
+  menu.classList.toggle("active");
+};
+
+document.addEventListener("click", function(event) {
+  if (!menu.contains(event.target) && !toggle.contains(event.target)) {
+    menu.classList.remove("active");
+  }
+});
+
+</script>
+</body>
+</html>
